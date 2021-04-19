@@ -5,7 +5,7 @@ const config = mysql.createPool({
   user: "root",
   port: 3306,
   password: "password",
-  database: "for-test",
+  database: "test",
   waitForConnections: true,
   connectionLimit: 10,
   queueLimit: 0,
