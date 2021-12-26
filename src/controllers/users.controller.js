@@ -277,10 +277,37 @@ async function deleteUsers(req, res, next) {
   }
 }
 
+async function getLastUsers(req, res, next) {
+  const conn = await config.getConnection();
+  // Begin transaction
+  await conn.beginTransaction();
+  try {
+    let [rows, fields] = await conn.query(
+      `select *
+      from users u
+      join (select n_id, n_fname, n_lname
+            from nurse) n
+            on (u.n_id = n.n_id)
+      order by u_id desc limit 1`
+    );
+    let result = rows;
+    console.log(result);
+    await conn.commit();
+    return res.send(result);
+  } catch (err) {
+    await conn.rollback();
+    return res.status(500).json(err);
+  } finally {
+    console.log("finally");
+    conn.release();
+  }
+}
+
 module.exports = {
   getAllUsers,
   getUsersByUid,
   createUsers,
   updateUsers,
   deleteUsers,
+  getLastUsers,
 };

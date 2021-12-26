@@ -7,6 +7,7 @@ const {
   createUsers,
   updateUsers,
   deleteUsers,
+  getLastUsers,
 } = require("../controllers/users.controller");
 const usersRoute = Router();
 
@@ -15,5 +16,6 @@ usersRoute.get("/:id", isLoggedIn, getUsersByUid);
 usersRoute.post("/", isLoggedIn, createUsers);
 usersRoute.put("/:id", isLoggedIn, updateUsers);
 usersRoute.delete("/:id", isLoggedIn, deleteUsers);
+usersRoute.get("/last", isLoggedIn, getLastUsers);
 
 module.exports = usersRoute;
