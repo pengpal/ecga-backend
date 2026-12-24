@@ -1,6 +1,6 @@
 # E-CGA back end
 
-The API for [E-CGA](https://github.com/pengpal/ECGA-front-end), a student project from 2021 that helps nurses assess the health of older patients. It uses Express and MySQL.
+The API for [E-CGA](https://github.com/pengpal/ecga-frontend), a student project from 2021 that helps nurses assess the health of older patients. It uses Express and MySQL.
 
 > This is a student project and is not meant for real medical use.
 
@@ -23,8 +23,8 @@ Joi checks the input, and bcrypt hashes the passwords.
 You need Node.js 16 and MySQL.
 
 ```sh
-git clone https://github.com/pengpal/ECGA-back-end.git
-cd ECGA-back-end
+git clone https://github.com/pengpal/ecga-backend.git
+cd ecga-backend
 npm ci
 MYSQL_HOST=127.0.0.1 node src/index.js
 ```
