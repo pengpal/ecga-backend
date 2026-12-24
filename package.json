@@ -1,5 +1,5 @@
 {
-  "name": "new-ECGA-back-end",
+  "name": "ecga-backend",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -9,15 +9,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pengpal/ECGA-back-end.git"
+    "url": "git+https://github.com/pengpal/ecga-backend.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/pengpal/ECGA-back-end/issues"
+    "url": "https://github.com/pengpal/ecga-backend/issues"
   },
-  "homepage": "https://github.com/pengpal/ECGA-back-end#readme",
+  "homepage": "https://github.com/pengpal/ecga-backend#readme",
   "dependencies": {
     "bcrypt": "^5.0.1",
     "cors": "^2.8.5",
