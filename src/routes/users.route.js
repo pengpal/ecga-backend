@@ -12,10 +12,10 @@ const {
 const usersRoute = Router();
 
 usersRoute.get("/", isLoggedIn, getAllUsers);
+usersRoute.get("/last", isLoggedIn, getLastUsers);
 usersRoute.get("/:id", isLoggedIn, getUsersByUid);
 usersRoute.post("/", isLoggedIn, createUsers);
 usersRoute.put("/:id", isLoggedIn, updateUsers);
 usersRoute.delete("/:id", isLoggedIn, deleteUsers);
-usersRoute.get("/last", isLoggedIn, getLastUsers);
 
 module.exports = usersRoute;
