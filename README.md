@@ -65,6 +65,10 @@ Every path starts with `/api`. After logging in, send the token as `Authorizatio
 - The repo has no database schema file, so you need to create the tables yourself: `nurse`, `users`, `form_result`, `form_ans` and `login_system`. The queries in `src/controllers` show which columns they use.
 - Logging in a second time without logging out returns no token.
 
+## Team
+
+[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@fordntp](https://github.com/fordntp) and other classmates
+
 <br>
 
 <a href="https://github.com/pengpal#gh-light-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/ecga-backend-light.svg" alt="Back to pengpal's profile"></a>
