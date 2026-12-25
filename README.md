@@ -67,7 +67,7 @@ Every path starts with `/api`. After logging in, send the token as `Authorizatio
 
 ## Team
 
-[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@fordntp](https://github.com/fordntp) and other classmates
+[@pengpal](https://github.com/pengpal), [@chayanpx](https://github.com/chayanpx), [@Pando5](https://github.com/Pando5), [@fordntp](https://github.com/fordntp)
 
 <br>
 
