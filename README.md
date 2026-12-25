@@ -1,10 +1,16 @@
-# E-CGA backend
+<div align="center">
 
-`Node.js` `Express` `MySQL` `Joi` `bcrypt`
+<img src="icon.svg" alt="" width="112">
+
+# E-CGA backend
 
 The API for [E-CGA](https://github.com/pengpal/ecga-frontend), a student project from 2021 that helps nurses assess the health of older patients.
 
+`Node.js` `Express` `MySQL` `Joi` `bcrypt`
+
 [Frontend](https://github.com/pengpal/ecga-frontend) · [Version 2](https://github.com/pengpal/ecga-v2-backend)
+
+</div>
 
 > This is a student project and is not meant for real medical use.
 
